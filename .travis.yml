@@ -1,6 +1,6 @@
 sudo: required
 
-dist: trusty
+dist: jammy
 language: cpp
 
 cache:
@@ -20,7 +20,7 @@ matrix:
             - gfortran
             - libxi-dev
             - liblapack-dev
-            - python3.5-dev
+            - python3-dev
             - tcsh
             - curl
             - git
